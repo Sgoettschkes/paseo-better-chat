@@ -1,0 +1,9 @@
+{
+  "id": "better-chat",
+  "name": "Better chat",
+  "description": "Personal restyling of Paseo's agent chat",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.22.2"
+  }
+}
