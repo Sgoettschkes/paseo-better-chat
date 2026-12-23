@@ -8,6 +8,7 @@ import {
   TOOL_LABEL_ATTRIBUTE,
   type ToolKey,
 } from "./tool-key";
+import { SELECTION_HIGHLIGHT } from "./web/chat-about";
 
 const TERMINAL = (name: string) => `var(--colors-terminal-${name})`;
 const EXTRA_MUTED = "var(--colors-foreground-extra-muted)";
@@ -116,6 +117,11 @@ ${THINKING} > div:not(:first-child) * {
   font-style: italic !important;
 }`;
 
+// The passage of an open "Chat about this" card.
+const SELECTION_CSS = `::highlight(${SELECTION_HIGHLIGHT}) {
+  background-color: color-mix(in srgb, ${ACCENT_BRIGHT} 35%, transparent);
+}`;
+
 export const CHAT_CSS = [
   HEADING_CSS,
   BOLD_CSS,
@@ -127,4 +133,5 @@ export const CHAT_CSS = [
   OWN_MESSAGE_CSS,
   OUTLINE_CSS,
   THINKING_CSS,
+  SELECTION_CSS,
 ].join("\n\n");
